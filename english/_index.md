@@ -2,6 +2,8 @@
 title: Aspose.LLM API References
 additionalTitle: Aspose API References
 type: docs
+layout: family
+family: llm
 url: /
 keywords: "LLM, Large Language Models, AI, Chat, Text Generation, Code Generation, Natural Language Understanding, Multimodal, Aspose.LLM Features, documentation"
 description: "Aspose.LLM APIs for .NET developers, building powerful AI and large language model applications with local inference, chat sessions, and multimodal support."
